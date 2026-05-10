@@ -1,0 +1,70 @@
+.banner {
+    background-color: #6f42c1;
+    color: white;
+    border-radius: 15px;
+}
+
+.card {
+    border-radius: 12px;
+}
+.banner {
+    background-color: #0d6efd;
+    color: white;
+    border-radius: 15px;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background-color: #1f232b;
+}
+
+.sidebarlogo {
+    width: 90px;
+    display: block;
+    margin: auto;
+}
+
+.sidebartext {
+    color: white;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.sidebartext:hover {
+    color: #0d6efd;
+}
+
+.active {
+    color: #0d6efd;
+    text-decoration: underline;
+}
+
+.maincontent {
+    width: 100%;
+    background-color: #f1f1f1;
+}
+
+.titlebox {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.subjectcard {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.2);
+}
+
+.subjectimg {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
